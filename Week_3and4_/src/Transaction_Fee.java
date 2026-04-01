@@ -1,5 +1,3 @@
-package Week3_4;
-
 import java.util.*;
 
 class Transaction {
@@ -13,17 +11,12 @@ class Transaction {
         this.timestamp = timestamp;
     }
 
-    @Override
     public String toString() {
-        return "Transaction{" +
-                "id='" + id + '\'' +
-                ", fee=" + fee +
-                ", timestamp='" + timestamp + '\'' +
-                '}';
+        return id + ":" + fee + "@" + timestamp;
     }
 }
 
-public class Transaction_Fee {
+public class Transaction_Fee{
 
     public static void bubbleSort(ArrayList<Transaction> list) {
         int n = list.size();
@@ -95,7 +88,7 @@ public class Transaction_Fee {
         if (transactions.size() <= 100) {
             ArrayList<Transaction> bubbleList = new ArrayList<>(transactions);
             bubbleSort(bubbleList);
-            System.out.println("Bubble Sorted: " + bubbleList.toString());
+            System.out.println("Bubble Sorted: " + bubbleList);
         } else {
             ArrayList<Transaction> insertionList = new ArrayList<>(transactions);
             insertionSort(insertionList);
@@ -104,7 +97,7 @@ public class Transaction_Fee {
 
         ArrayList<Transaction> insertionList = new ArrayList<>(transactions);
         insertionSort(insertionList);
-        System.out.println("Insertion Sorted (fee + timestamp): " + insertionList.toString());
+        System.out.println("Insertion Sorted (fee + timestamp): " + insertionList);
 
         findOutliers(transactions);
     }

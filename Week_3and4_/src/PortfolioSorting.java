@@ -1,5 +1,3 @@
-package Week3_4;
-
 import java.util.*;
 
 class Asset {
